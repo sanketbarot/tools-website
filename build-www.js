@@ -7,8 +7,6 @@ const DEST_DIR = path.join(__dirname, 'www');
 // Items to ignore at the root level
 const IGNORE_ROOT_ITEMS = [
     'node_modules',
-    'android',
-    'ios',
     'www',
     'scripts',
     '.github',
@@ -19,7 +17,6 @@ const IGNORE_ROOT_ITEMS = [
     'seo-manifest.json',
     'SEO_REPORT.md',
     '.seo-cache.json',
-    'tools-website.apk',
     '.git'
 ];
 

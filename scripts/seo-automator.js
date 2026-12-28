@@ -27,7 +27,7 @@ const MANIFEST_FILE = path.join(ROOT_DIR, 'seo-manifest.json');
 const SITEMAP_FILE = path.join(ROOT_DIR, 'sitemap.xml');
 const ROBOTS_FILE = path.join(ROOT_DIR, 'robots.txt');
 
-const IGNORE_DIRS = new Set(['node_modules', '.git', 'android', 'ios', 'www', 'admin', 'scripts', '.github']);
+const IGNORE_DIRS = new Set(['node_modules', '.git', 'www', 'admin', 'scripts', '.github']);
 const NOINDEX_FILES = new Set(['login.html', '404.html', '500.html', 'google768f32ab012d5135.html']);
 const EXCLUDE_FROM_SEO = new Set(['google768f32ab012d5135.html']);
 
